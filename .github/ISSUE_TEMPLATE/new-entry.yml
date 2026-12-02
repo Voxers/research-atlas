@@ -1,0 +1,81 @@
+name: New entry for the atlas
+description: Propose a work, session or format you saw at an event.
+title: "New entry: "
+labels: ["new entry"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for adding to the Research Atlas. This repository and the site are public: only share photos you took yourself or may share, and nothing that identifies participants without their consent.
+  - type: input
+    id: title
+    attributes:
+      label: Title of the work or session
+    validations:
+      required: true
+  - type: input
+    id: makers
+    attributes:
+      label: Makers, and their country or origin
+  - type: input
+    id: event
+    attributes:
+      label: Event
+      description: An existing event (for example IDFA 2026) or a new one, with place and dates.
+    validations:
+      required: true
+  - type: input
+    id: venue
+    attributes:
+      label: Venue or programme
+      description: For example DocLab exhibition, Screenings, Industry programme.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of work
+      options: [Installation, VR and games, Feature film, Short film, Exhibition, Talk or session, Series and formats, Tools and platforms, Book, Other]
+  - type: input
+    id: project
+    attributes:
+      label: Project
+      description: Which research project this observation is for.
+  - type: textarea
+    id: what
+    attributes:
+      label: What it is
+      description: Describe the work so a colleague who wasn’t there understands it.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters
+      description: What can a project learn from it?
+    validations:
+      required: true
+  - type: textarea
+    id: quote
+    attributes:
+      label: Key quote or observation (optional)
+  - type: checkboxes
+    id: questions
+    attributes:
+      label: Research questions
+      options:
+        - label: Storytelling and quality
+        - label: Audience and depth
+        - label: Ethics and production
+  - type: textarea
+    id: strategies
+    attributes:
+      label: Design strategies it supports
+      description: Name existing strategies from the site, or propose a new one in one line.
+  - type: input
+    id: link
+    attributes:
+      label: Link to the work (https)
+  - type: textarea
+    id: photos
+    attributes:
+      label: Photos
+      description: Drag photos here, with a short caption for each.
