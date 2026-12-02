@@ -1,0 +1,28 @@
+{
+  "title": "Pika Enact",
+  "by": "Pika Labs",
+  "from": "United States",
+  "kind": "Tools and platforms",
+  "eventId": "tincfest-2026",
+  "venue": "Follow-up research",
+  "place": "Published 18 November 2026",
+  "project": "Short & Deep",
+  "what": "A research preview published on 18 November 2026: a live environment that simulates directing on a set. Characters are AI agents; you stage them with the mouse, give direction by typing or speaking, and steer a virtual camera while video and sound are generated in sub-second chunks. Not available to consumers.",
+  "why": "It detaches ‘directing’ from filming real people. For documentary that touches the core, the contract that what you see really happened, with real people who gave consent. The announcement says nothing about consent or likeness rights, which confirms that makers must draw their own lines.",
+  "quote": "",
+  "q": [
+    "ethics"
+  ],
+  "strategies": [
+    "consent",
+    "ai"
+  ],
+  "link": "https://pika.art/blog/pika-enact",
+  "linkLabel": "",
+  "report": "https://docs.google.com/document/d/14anCABVhAcTBwJi7W5lgHlgPxPgOlHWhcD-YDOieI4k/edit",
+  "photos": "",
+  "images": [],
+  "order": 23,
+  "featured": false,
+  "addedBy": "Annabel Verbeke"
+}

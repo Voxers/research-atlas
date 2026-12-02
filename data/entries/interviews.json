@@ -1,0 +1,48 @@
+{
+  "title": "Interviews with Two Strangers",
+  "by": "Carrie Sijia Wang",
+  "from": "United States",
+  "kind": "Installation",
+  "eventId": "idfa-2026",
+  "venue": "DocLab exhibition",
+  "place": "De Brakke Grond",
+  "project": "Short & Deep",
+  "what": "Two upright screens. On the left, an in-person conversation between Wang and a theatre-maker over sixty, as video with subtitles. On the right, the same person’s earlier typed chat with a chatbot that imitates Wang’s way of talking. The chatbot answers smoothly and flatteringly; the human conversation hesitates and builds.",
+  "why": "The format follows the context: a 2 h 12 loop on two screens at DocLab, one screen plus a 46-minute version at La MaMa in New York. The upright screen makes the interview intimate. Wang also distilled the work into eleven double-sided cards, coded without AI. Same person, same subject, two forms side by side: a model for showing a long scene next to the short format distilled from it.",
+  "quote": "Open question: do the two screens run in sync, or independently? Still to ask the artist.",
+  "q": [
+    "story",
+    "ethics"
+  ],
+  "strategies": [
+    "new-form",
+    "frame",
+    "rhythm",
+    "ai"
+  ],
+  "link": "https://carriesijiawang.com/portfolio_page/interviews-with-two-strangers/",
+  "linkLabel": "",
+  "report": "https://docs.google.com/document/d/12B2lKDS7AqLrY2mCb7JKHokj2UE6hvx_VKe5hwxaNeM/edit",
+  "photos": "https://drive.google.com/drive/folders/1YpacB2n0vclEUoerrZyWlylVVmzr1oAF",
+  "images": [
+    {
+      "file": "IMG_3089.jpg",
+      "caption": "The in-person conversation on the upright screen, with subtitles"
+    },
+    {
+      "file": "IMG_3085.jpg",
+      "caption": "The two screens side by side"
+    },
+    {
+      "file": "IMG_3087.jpg",
+      "caption": "The chatbot conversation, shown as text"
+    },
+    {
+      "file": "IMG_3083.jpg",
+      "caption": "Wall label"
+    }
+  ],
+  "order": 2,
+  "featured": true,
+  "addedBy": "Annabel Verbeke"
+}

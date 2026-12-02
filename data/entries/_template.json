@@ -1,0 +1,30 @@
+{
+  "title": "",
+  "by": "",
+  "from": "",
+  "kind": "Installation",
+  "eventId": "idfa-2026",
+  "venue": "",
+  "place": "",
+  "project": "",
+  "what": "",
+  "why": "",
+  "quote": "",
+  "q": [
+    "story"
+  ],
+  "strategies": [],
+  "link": "",
+  "linkLabel": "",
+  "report": "",
+  "photos": "",
+  "images": [
+    {
+      "file": "example.jpg",
+      "caption": ""
+    }
+  ],
+  "order": 999,
+  "featured": false,
+  "addedBy": ""
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Is AI stealing my documentary?",
+  "by": "IDFA Industry Talk, with the APA Best Practices",
+  "from": "Amsterdam",
+  "kind": "Talk or session",
+  "eventId": "idfa-2026",
+  "venue": "Industry programme",
+  "place": "Stadsschouwburg, 16 November",
+  "project": "Short & Deep",
+  "what": "What happens to images of real people when they circulate in a new form and outside their original context? Built on the Archival Producers Alliance guidelines on generative AI: primary sources, transparency, legal issues and the ethics of simulating real people.",
+  "why": "Contracts should exclude in plain language what you don’t want; AI training hidden in a general clause is a red flag. Distributors don’t take over liability. People who said yes to a film did not think of AI training. A disclaimer at the start or end of a film is not enough, because fragments get shown without it. And a change of format is a content choice: what falls outside the frame changes what the viewer understands.",
+  "quote": "Every short format must carry its own context and credits, in the subtitles, the caption or the image itself.",
+  "q": [
+    "ethics"
+  ],
+  "strategies": [
+    "context",
+    "consent",
+    "ai"
+  ],
+  "link": "https://www.archivalproducersalliance.com/tool-kit-for-documentaries",
+  "linkLabel": "APA toolkit",
+  "report": "https://docs.google.com/document/d/1Q_4R9izj38t1PsOFJLkyrujiUrkIxoVM24FsRc4eY5s/edit",
+  "photos": "https://drive.google.com/drive/folders/1G-1VLt-mbek5qExxVbaLVb5fozpe15mF",
+  "images": [
+    {
+      "file": "IMG_3035.jpg",
+      "caption": "The panel at the Stadsschouwburg"
+    },
+    {
+      "file": "IMG_3032.jpg",
+      "caption": "Talking points on screen"
+    }
+  ],
+  "order": 20,
+  "featured": false,
+  "addedBy": "Annabel Verbeke"
+}
